@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #1a1a1a;
+            color: #e0e0e0;
+        }
+        
+        .navbar {
+            background-color: #2d2d2d !important;
+            border-bottom: 1px solid #404040;
+        }
+        
+        .navbar-brand, .nav-link {
+            color: #ffffff !important;
+        }
+        
+        .nav-link:hover {
+            color: #cccccc !important;
+        }
+        
+        .carousel-item img {
+            filter: brightness(0.7);
+        }
+        
+        .carousel-caption {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            border-radius: 10px;
+        }
+        
+        .bg-light {
+            background-color: #2a2a2a !important;
+        }
+        
+        .card {
+            background-color: #333333;
+            border: 1px solid #404040;
+            color: #e0e0e0;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .text-muted {
+            color: #aaaaaa !important;
+        }
+        
+        .btn-primary {
+            background-color: #5a5a5a;
+            border-color: #6a6a6a;
+        }
+        
+        .btn-primary:hover {
+            background-color: #6a6a6a;
+            border-color: #7a7a7a;
+        }
+        
+        .form-control {
+            background-color: #404040;
+            border: 1px solid #555555;
+            color: #e0e0e0;
+        }
+        
+        .form-control:focus {
+            background-color: #404040;
+            border-color: #6a6a6a;
+            color: #e0e0e0;
+            box-shadow: 0 0 0 0.25rem rgba(106, 106, 106, 0.25);
+        }
+        
+        .form-label {
+            color: #cccccc;
+        }
+        
+        footer {
+            background-color: #1a1a1a !important;
+            border-top: 1px solid #404040;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+            <div class="container">
+                <a class="navbar-brand" href="#home">My Portfolio</a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projects">Projects</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+      
+        <section id="home">
+            <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+                
+                <div class="carousel-inner">
+         
+                    <div class="carousel-item active">
+                        <img src="img/Orange and Dark Blue Colorful Design Class Google Classroom Header (1).png" class="d-block w-100" alt="Web Development" style="height: 500px; object-fit: cover;">
+                        <div class="carousel-caption d-none d-md-block">
+                          
+                        </div>
+                    </div>
+    
+                    <div class="carousel-item">
+                        <img src="img/huu.png" class="d-block w-100" alt="Programming" style="height: 500px; object-fit: cover;">
+                        <div class="carousel-caption d-none d-md-block">
+                          
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/thx.png" class="d-block w-100" alt="Mobile Development" style="height: 500px; object-fit: cover;">
+                        <div class="carousel-caption d-none d-md-block">
+    
+                        </div>
+                    </div>
+                </div>
+  
+                <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </section>
+
+        <section id="projects" class="py-5 bg-light">
+            <div class="container">
+
+                <div class="row mb-5">
+                    <div class="col-12 text-center">
+                        <h2 class="display-5 fw-bold">ผลงานของฉัน</h2>
+                        <p class="lead text-muted">รวมผลงานที่ได้สร้างสรรค์ขึ้น</p>
+                    </div>
+                </div>
+                
+                <div class="row">
+          
+                    <div class="col-sm-12 col-md-6 col-lg-4 mb-4">
+                        <div class="card h-100">
+                            <img src="img/cisco.jpg" class="card-img-top" alt="E-commerce Website">
+                            <div class="card-body">
+                                <h5 class="card-title">การจำลองระบบเครือข่ายองค์กรด้วย Cisco Packet Tracer</h5>
+                                <p class="card-text">จำลองการเชื่อมต่อระหว่างสาขาและควบคุมการเข้าถึงเครือข่าย</p>
+                                <a href="#" class="btn btn-primary">ดูโปรเจกต์</a>
+                            </div>
+                        </div>
+                    </div>
+          
+                    <div class="col-sm-12 col-md-6 col-lg-4 mb-4">
+                        <div class="card h-100">
+                            <img src="img/wireshark.jpeg" class="card-img-top" alt="Mobile App">
+                            <div class="card-body">
+                                <h5 class="card-title">การวิเคราะห์ทราฟฟิกเครือข่ายด้วย Wireshark</h5>
+                                <p class="card-text">วิเคราะห์การทำงานของโปรโตคอล (ICMP, TCP, UDP) และตรวจหาพฤติกรรมผิดปกติ</p>
+                                <a href="#" class="btn btn-primary">ดูโปรเจกต์</a>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <div class="col-sm-12 col-md-6 col-lg-4 mb-4">
+                        <div class="card h-100">
+                            <img src="img/1_GQNPdtgI7wJBvSwWk_d-DQ.png" class="card-img-top" alt="Dashboard">
+                            <div class="card-body">
+                                <h5 class="card-title">การตั้งค่า Firewall และ Access Control List (ACL)</h5>
+                                <p class="card-text">ป้องกันการโจมตีเบื้องต้นและการเข้าถึงโดยไม่ได้รับอนุญาต</p>
+                                <a href="#" class="btn btn-primary">ดูโปรเจกต์</a>
+                            </div>
+                        </div>
+                    </div>
+   
+                    <div class="col-sm-12 col-md-6 col-lg-4 mb-4">
+                        <div class="card h-100">
+                            <img src="img/Why-use-Linux.jpg" class="card-img-top" alt="API Service">
+                            <div class="card-body">
+                                <h5 class="card-title">การติดตั้ง Web Server บน Linux และการทำ Hardening Security</h5>
+                                <p class="card-text">ติดตั้ง Apache/Nginx และกำหนดค่า SSL/TLS</p>
+                                <a href="#" class="btn btn-primary">ดูโปรเจกต์</a>
+                            </div>
+                        </div>
+                    </div>
+  
+                    <div class="col-sm-12 col-md-6 col-lg-4 mb-4">
+                        <div class="card h-100">
+                            <img src="img/Penetration-Testing.webp" class="card-img-top" alt="Portfolio Website">
+                            <div class="card-body">
+                                <h5 class="card-title">การใช้ Kali Linux สำหรับทดสอบเจาะระบบ (Penetration Testing Lab)</h5>
+                                <p class="card-text">ใช้เครื่องมือ Nmap, Hydra, Metasploit เพื่อทดสอบความปลอดภัย</p>
+                                <a href="#" class="btn btn-primary">ดูโปรเจกต์</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-sm-12 col-md-6 col-lg-4 mb-4">
+                        <div class="card h-100">
+                            <img src="img/1_0nM09ZglMuFxU1H6CMPcrQ.png"  class="card-img-top" alt="AI Project">
+                            <div class="card-body">
+                                <h5 class="card-title">การจัดทำระบบเครือข่ายเสมือนด้วย VMware/VirtualBox</h5>
+                                <p class="card-text">สร้าง Virtual LAN และเชื่อมต่อ VM หลายเครื่อง</p>
+                                <a href="#" class="btn btn-primary">ดูโปรเจกต์</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="py-5">
+            <div class="container">
+                <div class="row mb-5">
+                    <div class="col-12 text-center">
+                        <h2 class="display-5 fw-bold">ติดต่อเรา</h2>
+                        <p class="lead text-muted">สนใจร่วมงานหรือมีคำถาม สามารถติดต่อได้</p>
+                    </div>
+                </div>
+                
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <form>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="mb-3">
+                                        <label for="firstName" class="form-label">ชื่อ</label>
+                                        <input type="text" class="form-control" id="firstName">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="mb-3">
+                                        <label for="lastName" class="form-label">นามสกุล</label>
+                                        <input type="text" class="form-control" id="lastName">
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="row">
+                                <div class="col-12">
+                                    <div class="mb-3">
+                                        <label for="email" class="form-label">อีเมล</label>
+                                        <input type="email" class="form-control" id="email">
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="row">
+                                <div class="col-12">
+                                    <div class="mb-3">
+                                        <label for="message" class="form-label">ข้อความ</label>
+                                        <textarea class="form-control" id="message" rows="5"></textarea>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="row">
+                                <div class="col-12 text-center">
+                                    <button type="submit" class="btn btn-primary btn-lg">ส่งข้อความ</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="mb-0">&copy; 2024 My Portfolio. สงวนลิขสิทธิ์.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+   
+    <script>
+       
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const navbarHeight = document.querySelector('.navbar').offsetHeight;
+                    const targetPosition = target.offsetTop - navbarHeight;
+                    
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                const navbarCollapse = document.querySelector('.navbar-collapse');
+                if (navbarCollapse.classList.contains('show')) {
+                    const bsCollapse = new bootstrap.Collapse(navbarCollapse);
+                    bsCollapse.hide();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
